@@ -15,7 +15,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 11200,,Miranda de Ebro,,42.691024,-2.940366,,,,,Europe/Madrid,1
 13200,,Bilbao-Intermod. Abando Indalecio Prieto,,43.2601304,-2.9285592,,,,,Europe/Madrid,1
 13106,,Llodio,,43.1423514,-2.9606511,,,,,Europe/Madrid,1
-11511,,San SebastiÃ¡n-Donostia,,43.3176961,-1.9767172,,,,,Europe/Madrid,2
+11511,,San SebastiÃ¡n-Donostia,,43.3176961,-1.9767172,,,,,Europe/Madrid,1
 11208,,Vitoria-Gasteiz,,42.841517,-2.672601,,,,,Europe/Madrid,1
 11300,,Altsasu,,42.894847,-2.181237,,,,,Europe/Madrid,2
 11400,,Zumarraga,,43.0870824,-2.3202298,,,,,Europe/Madrid,1
@@ -95,13 +95,13 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 60902,,Villena,,38.631738,-0.867689,,,,,Europe/Madrid,1
 65318,,BenicÃ ssim,,40.0579451,0.0577646,,,,,Europe/Madrid,1
 61307,,Cartagena,,37.604967,-0.975122,,,,,Europe/Madrid,1
-62103,,Elche/Elx-Parc,,38.2717809,-0.6952193,,,,,Europe/Madrid,1
-62002,,Orihuela-Miguel HernÃ¡ndez,,38.0779321,-0.944606,,,,,Europe/Madrid,1
+62103,,Elche/Elx-Parc,,38.2717809,-0.6952193,,,,,Europe/Madrid,2
+62002,,Orihuela-Miguel HernÃ¡ndez,,38.0779321,-0.944606,,,,,Europe/Madrid,2
 61304,,Torre-Pacheco,,37.746905,-0.967078,,,,,Europe/Madrid,2
 61303,,Balsicas-Mar Menor,,37.81884,-0.950891,,,,,Europe/Madrid,2
-61200,,Murcia del Carmen,,37.9748243,-1.131508,,,,,Europe/Madrid,1
-6006,,Lorca-Sutullena,,37.6721129,-1.6962305,,,,,Europe/Madrid,1
-6002,,Alhama de Murcia,,37.8494024,-1.4145141,,,,,Europe/Madrid,1
+61200,,Murcia del Carmen,,37.9748243,-1.131508,,,,,Europe/Madrid,2
+6006,,Lorca-Sutullena,,37.6721129,-1.6962305,,,,,Europe/Madrid,2
+6002,,Alhama de Murcia,,37.8494024,-1.4145141,,,,,Europe/Madrid,2
 6003,,Totana,,37.7635424,-1.4956153,,,,,Europe/Madrid,2
 51003,,Sevilla-Santa Justa,,37.3924955,-5.9749269,,,,,Europe/Madrid,1
 37200,,Ciudad Real,,38.9853,-3.913633,,,,,Europe/Madrid,1
@@ -152,7 +152,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 3410,,Elche/Elx AV,,38.24551,-0.76675,,,,,Europe/Madrid,2
 92102,,Toledo,,39.862272,-4.011244,,,,,Europe/Madrid,1
 3412,,Callosa de Segura-Cox,,38.1227708,-0.8745727,,,,,Europe/Madrid,2
-62001,,Beniel,,38.0448608,-0.9994759,,,,,Europe/Madrid,1
+62001,,Beniel,,38.0448608,-0.9994759,,,,,Europe/Madrid,2
 99159,,Santiago-TurÃ­stico,,42.870842,-8.544697,,,,,Europe/Madrid,2
 31416,,Cerceda-Meirama,,43.2078791,-8.4467723,,,,,Europe/Madrid,2
 23021,,PadrÃ³n Barbanza,,42.738967,-8.652614,,,,,Europe/Madrid,2
@@ -318,16 +318,16 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 50417,,Campus Universitario de Rabanales,,37.91256,-4.72086,,,,,Europe/Madrid,1
 50501,,El HiguerÃ³n,,37.870271,-4.838942,,,,,Europe/Madrid,2
 50502,,Villarrubia de CÃ³rdoba,,37.847574,-4.915339,,,,,Europe/Madrid,2
-1009,,Pedrera,,37.222396,-4.893519,,,,,Europe/Madrid,2
 54405,,Ãlora,,36.8198747,-4.6996105,,,,,Europe/Madrid,1
 54400,,Bobadilla,,37.037073,-4.727942,,,,,Europe/Madrid,1
+1009,,Pedrera,,37.222396,-4.893519,,,,,Europe/Madrid,2
 56308,,GÃ¡dor,,36.951624,-2.487658,,,,,Europe/Madrid,2
 56305,,GÃ©rgal,,37.108847,-2.591556,,,,,Europe/Madrid,2
 56301,,FiÃ±ana,,37.184647,-2.839757,,,,,Europe/Madrid,2
 56103,,BenalÃºa de Guadix,,37.345277,-3.163177,,,,,Europe/Madrid,2
 57003,,Iznalloz,,37.395852,-3.527947,,,,,Europe/Madrid,2
-60914,,Universidad de Alicante,,38.384165,-0.528411,,,,,Europe/Madrid,1
-60913,,Sant Vicent Centre,,38.3946533,-0.5287247,,,,,Europe/Madrid,1
+60914,,Universidad de Alicante,,38.384165,-0.528411,,,,,Europe/Madrid,2
+60913,,Sant Vicent Centre,,38.3946533,-0.5287247,,,,,Europe/Madrid,2
 65400,,Tortosa,,40.807333,0.5230136,,,,,Europe/Madrid,1
 65003,,ValÃ¨ncia-Cabanyal,,39.4702456,-0.3346772,,,,,Europe/Madrid,1
 65208,,Vila-Real,,39.9330935,-0.0967681,,,,,Europe/Madrid,1
@@ -336,11 +336,11 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 65314,,Ulldecona-Alcanar-La SÃ©nia,,40.5959267,0.44927448,,,,,Europe/Madrid,1
 65206,,Nules la Villavella,,39.8532354,-0.1527317,,,,,Europe/Madrid,1
 62003,,Callosa de Segura,,38.1227686,-0.8745747,,,,,Europe/Madrid,2
-62100,,San Isidro-Albatera-Catral,,38.1670209,-0.8380854,,,,,Europe/Madrid,1
+62100,,San Isidro-Albatera-Catral,,38.1670209,-0.8380854,,,,,Europe/Madrid,2
 62101,,Crevillente,,38.2245622,-0.7815283,,,,,Europe/Madrid,2
-62102,,Elche/Elx-CarrÃºs,,38.2689783,-0.7063992,,,,,Europe/Madrid,1
+62102,,Elche/Elx-CarrÃºs,,38.2689783,-0.7063992,,,,,Europe/Madrid,2
 62104,,Torrellano,,38.2896365,-0.5824572,,,,,Europe/Madrid,2
-62109,,Sant Gabriel,,38.3290647,-0.5086866,,,,,Europe/Madrid,1
+62109,,Sant Gabriel,,38.3290647,-0.5086866,,,,,Europe/Madrid,2
 60907,,Novelda-Aspe,,38.407086,-0.777744,,,,,Europe/Madrid,2
 60904,,Sax,,38.544251,-0.813729,,,,,Europe/Madrid,2
 60900,,La Encina,,38.765344,-0.954244,,,,,Europe/Madrid,2
@@ -369,17 +369,17 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 65209,,Almassora,,39.9549079,-0.0767713,,,,,Europe/Madrid,1
 65001,,Roca-CÃºper,,39.5262094,-0.3238405,,,,,Europe/Madrid,1
 65006,,Massalfassar,,39.5557532,-0.3183058,,,,,Europe/Madrid,2
-65201,,Les Valls,,39.7193457,-0.2397602,,,,,Europe/Madrid,1
+65201,,Les Valls,,39.7193457,-0.2397602,,,,,Europe/Madrid,2
 65203,,La Llosa,,39.7678109,-0.2029444,,,,,Europe/Madrid,1
 65205,,Moncofa,,39.8208891,-0.1626965,,,,,Europe/Madrid,2
 71400,,Reus,,41.1605229,1.10008978,,,,,Europe/Madrid,1
 79400,,Barcelona EstaciÃ³ de FranÃ§a,,41.3844866,2.18534785,,,,,Europe/Madrid,1
 71802,,Barcelona-Passeig de GrÃ cia,,41.3920862,2.16533862,,,,,Europe/Madrid,1
-71700,,Vilanova i la GeltrÃº,,41.2203207,1.73077249,,,,,Europe/Madrid,1
 71600,,Sant VicenÃ§ de Calders,,41.1862102,1.52480358,,,,,Europe/Madrid,1
 71503,,Torredembarra,,41.1427923,1.40578377,,,,,Europe/Madrid,1
 71502,,Altafulla-Tamarit,,41.1366479,1.37341488,,,,,Europe/Madrid,1
 71401,,Vila-seca,,41.1128193,1.15037877,,,,,Europe/Madrid,1
+71700,,Vilanova i la GeltrÃº,,41.2203207,1.73077249,,,,,Europe/Madrid,1
 71210,,Flix,,41.2293651,0.54010012,,,,,Europe/Madrid,1
 71211,,AscÃ³,,41.1823727,0.56902524,,,,,Europe/Madrid,1
 71300,,MÃ³ra la Nova,,41.1065823,0.65321819,,,,,Europe/Madrid,2
@@ -486,16 +486,16 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 11212,,Agurain-Salvatierra de Ãlava,,42.84643,-2.38921,,,,,Europe/Madrid,2
 11213,,Araia,,42.869599,-2.306807,,,,,Europe/Madrid,2
 11305,,Brinkola,,43.0189865,-2.3346811,,,,,Europe/Madrid,2
-11306,,Legazpi,,43.0510385,-2.3306103,,,,,Europe/Madrid,1
+11306,,Legazpi,,43.0510385,-2.3306103,,,,,Europe/Madrid,2
 11402,,OrmÃ¡iztegui,,43.0402752,-2.256462,,,,,Europe/Madrid,2
 11404,,Beasain,,43.0462687,-2.2022994,,,,,Europe/Madrid,1
-11405,,Ordizia,,43.0527547,-2.1791923,,,,,Europe/Madrid,2
+11405,,Ordizia,,43.0527547,-2.1791923,,,,,Europe/Madrid,1
 11501,,Tolosa-Centro,,43.1393963,-2.0741122,,,,,Europe/Madrid,2
 11503,,Billabona-Zizurkil,,43.1891906,-2.0553722,,,,,Europe/Madrid,2
 11504,,Andoain-Centro,,43.2155738,-2.0204595,,,,,Europe/Madrid,2
 11516,,Lezo-RenterÃ­a,,43.3159364,-1.8994386,,,,,Europe/Madrid,1
 11515,,Pasaia,,43.3189428,-1.9171727,,,,,Europe/Madrid,2
-11507,,Hernani-Erdia,,43.2664779,-1.9726232,,,,,Europe/Madrid,1
+11507,,Hernani-Erdia,,43.2664779,-1.9726232,,,,,Europe/Madrid,2
 81205,,Cortes de Navarra,,41.915076,-1.420439,,,,,Europe/Madrid,2
 81203,,Ribaforada,,41.997038,-1.515097,,,,,Europe/Madrid,2
 80115,,Villafranca de Navarra,,42.280734,-1.745716,,,,,Europe/Madrid,2
@@ -545,15 +545,15 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 10202,,Las Zorreras-Navalquejigo,,40.6093116,-4.0463626,,,,,Europe/Madrid,1
 10203,,El Escorial,,40.5853675,-4.1324053,,,,,Europe/Madrid,1
 10204,,Zarzalejo,,40.5389272,-4.1580662,,,,,Europe/Madrid,1
-10205,,Robledo de Chavela,,40.5208244,-4.2467592,,,,,Europe/Madrid,1
-10206,,Santa MarÃ­a de la Alameda-Peguerinos,,40.569001,-4.2691255,,,,,Europe/Madrid,1
+10205,,Robledo de Chavela,,40.5208244,-4.2467592,,,,,Europe/Madrid,2
+10206,,Santa MarÃ­a de la Alameda-Peguerinos,,40.569001,-4.2691255,,,,,Europe/Madrid,2
 10209,,El Pimpollar,,40.567587,-4.283541,,,,,Europe/Madrid,2
 10207,,Las Navas del MarquÃ©s,,40.589205,-4.362259,,,,,Europe/Madrid,2
 10208,,Navalperal,,40.591152,-4.408382,,,,,Europe/Madrid,2
 10300,,HerradÃ³n-La CaÃ±ada,,40.599275,-4.495039,,,,,Europe/Madrid,2
 97201,,Madrid-RamÃ³n y Cajal,,40.4881473,-3.6948037,,,,,Europe/Madrid,2
 97200,,Mirasierra-Paco de LucÃ­a,,40.499759,-3.7092505,,,,,Europe/Madrid,1
-97100,,Pitis,,40.4954173,-3.7261603,,,,,Europe/Madrid,1
+97100,,Pitis,,40.4954173,-3.7261603,,,,,Europe/Madrid,2
 10101,,Las Matas,,40.5523869,-3.8967664,,,,,Europe/Madrid,1
 10103,,Torrelodones,,40.574554,-3.9566013,,,,,Europe/Madrid,1
 10104,,Galapagar-La Navata,,40.6003138,-3.982259,,,,,Europe/Madrid,2
@@ -572,7 +572,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 12013,,Ortigosa del Monte,,40.832771,-4.168094,,,,,Europe/Madrid,2
 12014,,Navas de RiofrÃ­o-La Losa,,40.856673,-4.141103,,,,,Europe/Madrid,2
 10302,,Guimorcondo,,40.649062,-4.614987,,,,,Europe/Madrid,2
-35012,,Humanes,,40.2558101,-3.8287055,,,,,Europe/Madrid,1
+35012,,Humanes,,40.2558101,-3.8287055,,,,,Europe/Madrid,2
 10409,,ArÃ©valo,,41.047123,-4.701988,,,,,Europe/Madrid,2
 82100,,Soria,,41.754754,-2.476537,,,,,Europe/Madrid,1
 84104,,Quintana Redonda,,41.639726,-2.609682,,,,,Europe/Madrid,2
@@ -590,13 +590,13 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 70101,,San Fernando de Henares,,40.4427805,-3.5339866,,,,,Europe/Madrid,2
 70102,,TorrejÃ³n de Ardoz,,40.4547895,-3.47973,,,,,Europe/Madrid,1
 70107,,AlcalÃ¡ de Henares-Universidad,,40.5054303,-3.3353258,,,,,Europe/Madrid,2
-70104,,Meco,,40.5346731,-3.2986806,,,,,Europe/Madrid,1
+70104,,Meco,,40.5346731,-3.2986806,,,,,Europe/Madrid,2
 70105,,Azuqueca,,40.561077,-3.265397,,,,,Europe/Madrid,1
 70002,,Asamblea de Madrid-EntrevÃ­as,,40.3818618,-3.6680454,,,,,Europe/Madrid,1
 70003,,El Pozo,,40.3760377,-3.6561407,,,,,Europe/Madrid,1
 70005,,Vallecas,,40.382364,-3.623042,,,,,Europe/Madrid,2
 70109,,Santa Eugenia,,40.3869545,-3.6089855,,,,,Europe/Madrid,1
-70100,,VicÃ¡lvaro,,40.4012524,-3.595897,,,,,Europe/Madrid,1
+70100,,VicÃ¡lvaro,,40.4012524,-3.595897,,,,,Europe/Madrid,2
 70108,,Coslada,,40.423237,-3.5611109,,,,,Europe/Madrid,1
 70112,,Soto del Henares,,40.463964,-3.4414076,,,,,Europe/Madrid,1
 70111,,La Garena,,40.4805448,-3.3930055,,,,,Europe/Madrid,1
@@ -699,7 +699,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 67206,,Mora de Rubielos,,40.123142,-0.786145,,,,,Europe/Madrid,2
 67207,,Rubielos de Mora,,40.118006,-0.773463,,,,,Europe/Madrid,2
 67208,,Barracas,,40.01174,-0.696151,,,,,Europe/Madrid,2
-67215,,Segorbe-Ciudad,,39.8471755,-0.4823544,,,,,Europe/Madrid,1
+67215,,Segorbe-Ciudad,,39.8471755,-0.4823544,,,,,Europe/Madrid,2
 70403,,Arcos de JalÃ³n,,41.215854,-2.278998,,,,,Europe/Madrid,2
 70700,,Ricla-La Almunia,,41.501394,-1.40345,,,,,Europe/Madrid,2
 70505,,Terrer,,41.322218,-1.709254,,,,,Europe/Madrid,2
@@ -710,7 +710,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 70405,,Monreal de Ariza,,41.298767,-2.110448,,,,,Europe/Madrid,2
 70404,,Santa MarÃ­a de Huerta,,41.264421,-2.177525,,,,,Europe/Madrid,2
 70503,,Bubierca,,41.31719,-1.855198,,,,,Europe/Madrid,2
-50700,,Los Rosales,,37.5899718,-5.7261208,,,,,Europe/Madrid,2
+50700,,Los Rosales,,37.5899718,-5.7261208,,,,,Europe/Madrid,1
 40122,,Tocina,,37.6093044,-5.7316939,,,,,Europe/Madrid,2
 40119,,Villanueva del RÃ­o-Minas,,37.6617048,-5.7121543,,,,,Europe/Madrid,2
 40115,,Pedroso,,37.8373919,-5.7624522,,,,,Europe/Madrid,2
@@ -906,7 +906,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 5567,,Celorio,,43.42501,-4.81133,,,,,Europe/Madrid,2
 5569,,Poo,,43.42429,-4.78189,,,,,Europe/Madrid,2
 5621,,Torrelavega-Centro,,43.3510014,-4.0511789,,,,,Europe/Madrid,1
-5623,,Puente San Miguel,,43.3586724,-4.0877667,,,,,Europe/Madrid,1
+5623,,Puente San Miguel,,43.3586724,-4.0877667,,,,,Europe/Madrid,2
 5637,,CabezÃ³n de la Sal,,43.3079038,-4.2319437,,,,,Europe/Madrid,1
 5641,,TreceÃ±o,,43.31828,-4.30902,,,,,Europe/Madrid,2
 5643,,Roiz,,43.32821,-4.34927,,,,,Europe/Madrid,2
@@ -919,12 +919,12 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 5575,,Vidiago,,43.39647,-4.673,,,,,Europe/Madrid,2
 5573,,San Roque del Acebal,,43.39473,-4.73013,,,,,Europe/Madrid,2
 5451,,Bilbao la Concordia,,43.2601901,-2.9263839,,,,,Europe/Madrid,1
-13206,,Ametzola,,43.2547065,-2.9436598,,,,,Europe/Madrid,1
+13206,,Ametzola,,43.2547065,-2.9436598,,,,,Europe/Madrid,2
 5455,,Basurto Hospital,,43.2597699,-2.9538267,,,,,Europe/Madrid,1
-5457,,Zorrotza Zorrozgoiti,,43.2740398,-2.9740116,,,,,Europe/Madrid,2
-5461,,Irauregui,,43.248418,-2.9900734,,,,,Europe/Madrid,1
-5463,,Zaramillo,,43.2332894,-3.015904,,,,,Europe/Madrid,1
-5467,,Sodupe,,43.2020301,-3.050517,,,,,Europe/Madrid,1
+5457,,Zorrotza Zorrozgoiti,,43.2740398,-2.9740116,,,,,Europe/Madrid,1
+5461,,Irauregui,,43.248418,-2.9900734,,,,,Europe/Madrid,2
+5463,,Zaramillo,,43.2332894,-3.015904,,,,,Europe/Madrid,2
+5467,,Sodupe,,43.2020301,-3.050517,,,,,Europe/Madrid,2
 5473,,Aranguren,,43.2104561,-3.108399,,,,,Europe/Madrid,2
 5484,,Mimetiz,,43.2158138,-3.1312555,,,,,Europe/Madrid,1
 5487,,TraslaviÃ±a,,43.23329,-3.198304,,,,,Europe/Madrid,2
@@ -999,9 +999,9 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 5470,,Lambarri,,43.2060733,-3.0825107,,,,,Europe/Madrid,1
 5471,,GÃ¼eÃ±es,,43.2090276,-3.0952113,,,,,Europe/Madrid,1
 5474,,Aranguren-Apeadero,,43.2103517,-3.1140505,,,,,Europe/Madrid,1
-5475,,Zalla,,43.2129096,-3.1333368,,,,,Europe/Madrid,1
+5475,,Zalla,,43.2129096,-3.1333368,,,,,Europe/Madrid,2
 5477,,Colegio,,43.2112674,-3.1381409,,,,,Europe/Madrid,1
 5479,,Ibarra,,43.203959,-3.1448388,,,,,Europe/Madrid,1
 5481,,La Herrera,,43.2034521,-3.1705687,,,,,Europe/Madrid,2
-5483,,Balmaseda,,43.1963551,-3.1899562,,,,,Europe/Madrid,1
+5483,,Balmaseda,,43.1963551,-3.1899562,,,,,Europe/Madrid,2
 7004,,Ãguilas,,37.409865,-1.5725342,,,,,Europe/Madrid,2
