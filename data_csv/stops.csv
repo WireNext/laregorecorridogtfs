@@ -106,13 +106,12 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 51003,,Sevilla-Santa Justa,,37.3924955,-5.9749269,,,,,Europe/Madrid,1
 37200,,Ciudad Real,,38.9853,-3.913633,,,,,Europe/Madrid,1
 37300,,Puertollano,,38.69128,-4.111655,,,,,Europe/Madrid,1
-54413,,MÃ¡laga MarÃ­a Zambrano,,36.7113388,-4.4313888,,,,,Europe/Madrid,1
-37704,,Villanueva de CÃ³rdoba,,38.2554049,-4.570952,,,,,Europe/Madrid,2
-2002,,Puente Genil-Herrera,,37.3579,-4.821638,,,,,Europe/Madrid,1
-2003,,Antequera-Santa Ana,,37.069881,-4.719014,,,,,Europe/Madrid,1
 5000,,Granada,,37.184038,-3.609154,,,,,Europe/Madrid,1
 2030,,Antequera AV,,37.0334437,-4.5612901,,,,,Europe/Madrid,1
 5012,,Loja,,37.175372,-4.134841,,,,,Europe/Madrid,2
+54413,,MÃ¡laga MarÃ­a Zambrano,,36.7113388,-4.4313888,,,,,Europe/Madrid,1
+2003,,Antequera-Santa Ana,,37.069881,-4.719014,,,,,Europe/Madrid,1
+2002,,Puente Genil-Herrera,,37.3579,-4.821638,,,,,Europe/Madrid,1
 51405,,CÃ¡diz,,36.528935,-6.2879716,,,,,Europe/Madrid,1
 51406,,San Fernando-BahÃ­a Sur,,36.4680834,-6.2067676,,,,,Europe/Madrid,1
 51400,,Puerto de Santa MarÃ­a,,36.6040723,-6.2179261,,,,,Europe/Madrid,1
@@ -120,6 +119,7 @@ stop_id,stop_code,stop_name,stop_desc,stop_lat,stop_lon,zone_id,stop_url,locatio
 56312,,AlmerÃ­a,,36.834951,-2.455519,,,,,Europe/Madrid,1
 56200,,Guadix,,37.316873,-3.127209,,,,,Europe/Madrid,2
 56310,,Huercal-Viator,,36.885155,-2.436718,,,,,Europe/Madrid,2
+37704,,Villanueva de CÃ³rdoba,,38.2554049,-4.570952,,,,,Europe/Madrid,2
 43019,,Huelva,,37.2525922,-6.9448154,,,,,Europe/Madrid,1
 43011,,La Palma del Condado,,37.390665,-6.554444,,,,,Europe/Madrid,1
 74200,,Huesca,,42.133594,-0.409745,,,,,Europe/Madrid,1
